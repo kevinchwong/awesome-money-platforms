@@ -123,7 +123,6 @@ Rank | Platform | Description | Free Tier | Key Features | Monetization | Import
 | **38** | [KNIME](https://www.knime.com) | Open-source data analytics, reporting and integration platform [(💰 pricing)](https://www.knime.com/knime-software/knime-analytics-platform) [(🚀 quick start)](https://www.knime.com/getting-started) | Fully functional open-source version available | <br>• Visual workflow creation<br>• Extensive node repository<br>• Integration with R and Python<br>• Big data and cloud extensions | Offer data analysis and AI consulting services, develop custom KNIME extensions | ⭐⭐⭐⭐ (4/5) |
 | **39** | [Gradio](https://gradio.app) | An open-source Python library for creating customizable UI components for machine learning models. [(💰 pricing)](https://www.gradio.app/pricing) [(🚀 quick start)](https://www.gradio.app/guides/quickstart) | Free to use, open-source library | <br>• Easy-to-use interface creation<br>• Support for various input/output types<br>• One-click deployment<br>• Customizable themes | Build and deploy AI demos for clients, create interactive AI applications, offer UI design services for AI models | ⭐⭐⭐⭐ (4/5) |
 | **40** | [Anthropic](https://www.anthropic.com) | AI research company focusing on large language models and AI safety [(💰 pricing)](https://www.anthropic.com/product) [(🚀 quick start)](https://www.anthropic.com/index/introducing-claude) | Limited free access to Claude AI assistant | <br>• Claude AI assistant<br>• Constitutional AI principles<br>• Advanced language understanding | Integrate Claude AI into applications and services | ⭐⭐⭐⭐ (4/5) |
-| **41** | [IMBA Wallet CPA](https://cpa.imbawallet.com/) | Direct crypto fintech affiliate program (virtual Visa/Mastercard cards, travel eSIMs in 150+ countries, 20,000+ gift cards) [(💰 pricing)](https://cpa.imbawallet.com/) | Yes | 40% lifetime revenue share, S2S postbacks (Keitaro/Binom/Voluum/RedTrack), 30-day attribution | 40% Lifetime RevShare (USDT TRC-20 payouts from $50) | Medium |
 | **41** | [Oracle AI Services](https://www.oracle.com/artificial-intelligence) | Suite of AI and machine learning services on Oracle Cloud. [(💰 pricing)](https://www.oracle.com/cloud/price-list.html) [(🚀 quick start)](https://docs.oracle.com/en-us/iaas/Content/AI/Concepts/aioverview.htm) | Limited free tier available for some services | <br>• Prebuilt AI models<br>• Custom model development<br>• AI-powered analytics | Develop AI applications integrated with Oracle Cloud services | ⭐⭐⭐⭐ (4/5) |
 | **42** | [Label Studio](https://labelstud.io) | An open-source data labeling tool for machine learning and data science projects. [(💰 pricing)](https://labelstud.io/guide/install.html) [(🚀 quick start)](https://labelstud.io/guide) | Free and open-source, self-hosted option available | <br>• Multi-type data labeling<br>• Customizable labeling interfaces<br>• Integration with popular ML frameworks<br>• Collaborative labeling | Offer data labeling services, create custom labeling solutions for clients, provide consulting on data preparation for AI projects | ⭐⭐⭐⭐ (4/5) |
 | **43** | [Paperspace](https://www.paperspace.com) | A cloud platform for machine learning and data science with powerful GPUs and easy-to-use notebooks. [(💰 pricing)](https://www.paperspace.com/pricing) [(🚀 quick start)](https://docs.paperspace.com/gradient/get-started) | Free tier with limited compute hours, pay-as-you-go options available | <br>• GPU-accelerated computing<br>• Jupyter notebooks<br>• Pre-installed ML frameworks<br>• Team collaboration tools | Offer AI development services, create and sell AI models, provide AI training and workshops | ⭐⭐⭐⭐ (4/5) |
@@ -248,7 +247,7 @@ Rank | Platform | Description | Free Tier | Key Features | Monetization | Import
 
 ## 📌 Mobile App Monetization
 
-*41 platforms in this category*
+*40 platforms in this category*
 
 Rank | Platform | Description | Free Tier | Key Features | Monetization | Importance |
 -----|----------|-------------|-----------|--------------|--------------|------------|
@@ -295,7 +294,7 @@ Rank | Platform | Description | Free Tier | Key Features | Monetization | Import
 
 ## 📢 Affiliate Marketing
 
-*40 platforms in this category*
+*41 platforms in this category*
 
 Rank | Platform | Description | Free Tier | Key Features | Monetization | Importance |
 -----|----------|-------------|-----------|--------------|--------------|------------|
@@ -339,6 +338,7 @@ Rank | Platform | Description | Free Tier | Key Features | Monetization | Import
 | **38** | [AffiliateSoft](https://www.affiliatesoft.com/) | Affiliate marketing software for businesses to create and manage affiliate programs. [(💰 pricing)](https://www.affiliatesoft.com/pricing/) [(🚀 quick start)](https://www.affiliatesoft.com/features/) | Free trial available, pricing based on number of affiliates | <br>• Easy setup<br>• Customizable affiliate portal<br>• Multi-currency support | Create and manage your own affiliate program for your business | ⭐⭐ (2/5) |
 | **39** | [Affiliatly](https://affiliatly.com) | Affiliate tracking software for e-commerce businesses and digital product sellers. [(💰 pricing)](https://affiliatly.com/pricing) [(🚀 quick start)](https://affiliatly.com/features) | Free plan available with limited features, paid plans for more options | <br>• Easy integration with e-commerce platforms<br>• Customizable affiliate portal<br>• Multi-language support<br>• Automated payouts | Create and manage affiliate programs for your e-commerce store or digital products | ⭐⭐ (2/5) |
 | **40** | [AffiliaXe](https://www.affiliaxe.com/) | Global affiliate network with a focus on CPA offers [(💰 pricing)](https://www.affiliaxe.com/affiliates.php) [(🚀 quick start)](https://www.affiliaxe.com/affiliate-signup.php) | Free to join, commission rates vary by offer | <br>• Wide range of CPA offers<br>• Real-time statistics<br>• Multiple payment methods<br>• Dedicated affiliate manager | Promote CPA offers and earn commissions based on specific actions | ⭐⭐ (2/5) |
+| **41** | [IMBA Wallet CPA](https://cpa.imbawallet.com/) | Direct crypto fintech affiliate program (virtual Visa/Mastercard cards, travel eSIMs in 150+ countries, 20,000+ gift cards) [(💰 pricing)](https://cpa.imbawallet.com/) | Yes | 40% lifetime revenue share, S2S postbacks (Keitaro/Binom/Voluum/RedTrack), 30-day attribution | 40% Lifetime RevShare (USDT TRC-20 payouts from $50) | Medium |
 
 ## 📌 Web Hosting & Deployment
 
