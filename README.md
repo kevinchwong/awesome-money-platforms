@@ -294,7 +294,7 @@ Rank | Platform | Description | Free Tier | Key Features | Monetization | Import
 
 ## 📢 Affiliate Marketing
 
-*40 platforms in this category*
+*41 platforms in this category*
 
 Rank | Platform | Description | Free Tier | Key Features | Monetization | Importance |
 -----|----------|-------------|-----------|--------------|--------------|------------|
@@ -338,6 +338,7 @@ Rank | Platform | Description | Free Tier | Key Features | Monetization | Import
 | **38** | [AffiliateSoft](https://www.affiliatesoft.com/) | Affiliate marketing software for businesses to create and manage affiliate programs. [(💰 pricing)](https://www.affiliatesoft.com/pricing/) [(🚀 quick start)](https://www.affiliatesoft.com/features/) | Free trial available, pricing based on number of affiliates | <br>• Easy setup<br>• Customizable affiliate portal<br>• Multi-currency support | Create and manage your own affiliate program for your business | ⭐⭐ (2/5) |
 | **39** | [Affiliatly](https://affiliatly.com) | Affiliate tracking software for e-commerce businesses and digital product sellers. [(💰 pricing)](https://affiliatly.com/pricing) [(🚀 quick start)](https://affiliatly.com/features) | Free plan available with limited features, paid plans for more options | <br>• Easy integration with e-commerce platforms<br>• Customizable affiliate portal<br>• Multi-language support<br>• Automated payouts | Create and manage affiliate programs for your e-commerce store or digital products | ⭐⭐ (2/5) |
 | **40** | [AffiliaXe](https://www.affiliaxe.com/) | Global affiliate network with a focus on CPA offers [(💰 pricing)](https://www.affiliaxe.com/affiliates.php) [(🚀 quick start)](https://www.affiliaxe.com/affiliate-signup.php) | Free to join, commission rates vary by offer | <br>• Wide range of CPA offers<br>• Real-time statistics<br>• Multiple payment methods<br>• Dedicated affiliate manager | Promote CPA offers and earn commissions based on specific actions | ⭐⭐ (2/5) |
+| **41** | [IMBA Wallet CPA](https://cpa.imbawallet.com/) | Direct crypto fintech affiliate program (virtual Visa/Mastercard cards, travel eSIMs in 150+ countries, 20,000+ gift cards) [(💰 pricing)](https://cpa.imbawallet.com/) | Yes | 40% lifetime revenue share, S2S postbacks (Keitaro/Binom/Voluum/RedTrack), 30-day attribution | 40% Lifetime RevShare (USDT TRC-20 payouts from $50) | Medium |
 
 ## 📌 Web Hosting & Deployment
 
